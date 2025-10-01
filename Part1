@@ -1,0 +1,14 @@
+numbers = [1,2,3,4,5,6]
+even = [x for x in numbers if x % 2 == 0] # To check if its divizible by 2
+print(even)
+Squareeven = [x ** 2 for x in numbers if x % 2 == 0] # To check if its divizible by 2
+print(Squareeven)
+mydictoray = {str(x): x ** 2  for x in numbers} # To check exponet of numbers
+print(mydictoray)
+mydictoray1 = {str(x): x ** 2  for x in numbers if x % 2 == 0} # To check exponet of numbers
+print(mydictoray1)
+def caluclatesquare (num):
+    return num * num
+numberset = (1,6,7,3,9)
+result = map(caluclatesquare,numberset)
+print( list (result))
